@@ -44,8 +44,8 @@ void insertEnd(int value){
         temp=head;
         while(temp->next!=NULL){
             temp=temp->next;
-            temp->next=newnode;
         }
+        temp->next=newnode;
     }
 }
 void insertPos(int value , int pos){
