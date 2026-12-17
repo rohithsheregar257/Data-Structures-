@@ -10,8 +10,7 @@ struct node *queue_front = NULL;
 struct node *queue_rear = NULL;
 void push(int value)
 {
-struct node *newnode = (struct node*)
-malloc(sizeof(struct node));
+struct node *newnode = (struct node*)malloc(sizeof(struct node));
 if (newnode == NULL)
 {
 printf("Memory allocation failed!\n");
