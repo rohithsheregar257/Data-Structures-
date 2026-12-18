@@ -23,8 +23,8 @@ struct node *insert_beg(struct node *head, int value){
     }else{
         newnode->next = head;
         head=newnode;
-        return newnode;
-        }
+    }  
+    return newnode;
 }
 void display(struct node *head){
         struct node *current = head;
